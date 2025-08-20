@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Embedded Systems Engineer | Portfolio</title>
+    <meta name="description" content="Portfolio showcasing embedded systems engineering projects, microcontroller development, and IoT solutions.">
+    
+    <!-- Open Graph tags for social sharing -->
+    <meta property="og:title" content="Embedded Systems Engineer Portfolio">
+    <meta property="og:description" content="Showcasing innovative embedded systems projects and engineering solutions">
+    <meta property="og:type" content="website">
+    
+    <!-- Preload critical CSS -->
+    <link rel="preload" href="styles.css" as="style">
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Preconnect to external domains for faster loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Load only essential Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo" data-testid="link-home">
+                <span class="logo-icon">⚡</span>
+                Portfolio
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link" data-testid="link-nav-home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-testid="link-nav-about">About</a></li>
+                <li><a href="#projects" class="nav-link" data-testid="link-nav-projects">Projects</a></li>
+                <li><a href="#skills" class="nav-link" data-testid="link-nav-skills">Skills</a></li>
+                <li><a href="#contact" class="nav-link" data-testid="link-nav-contact">Contact</a></li>
+            </ul>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle" data-testid="button-nav-toggle" aria-label="Toggle navigation">
+            <label for="nav-toggle" class="nav-toggle-label">
+                <span class="hamburger"></span>
+            </label>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title" data-testid="text-hero-title">
+                    Embedded Systems
+                    <span class="highlight">Engineer</span>
+                </h1>
+                <p class="hero-subtitle" data-testid="text-hero-subtitle">
+                    Designing innovative solutions with microcontrollers, IoT devices, and real-time systems
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary" data-testid="button-view-projects">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary" data-testid="button-contact">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title" data-testid="text-about-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p data-testid="text-about-description">
+                        Passionate embedded systems engineer with expertise in designing and developing 
+                        efficient, reliable solutions for complex hardware-software integration challenges. 
+                        Experienced in microcontroller programming, sensor integration, and IoT systems.
+                    </p>
+                    <div class="stats">
+                        <div class="stat" data-testid="stat-experience">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat" data-testid="stat-projects">
+                            <span class="stat-number">20+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat" data-testid="stat-clients">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-label">Happy Clients</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title" data-testid="text-projects-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card" data-testid="card-project-1">
+                    <div class="project-image">
+                        <span>🌡️</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title" data-testid="text-project-title-1">IoT Environmental Monitor</h3>
+                        <p class="project-description" data-testid="text-project-description-1">Real-time environmental monitoring system using ESP32, collecting temperature, humidity, and air quality data with wireless transmission to cloud dashboard.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag" data-testid="tag-tech-esp32">ESP32</span>
+                            <span class="tech-tag" data-testid="tag-tech-cpp">C++</span>
+                            <span class="tech-tag" data-testid="tag-tech-wifi">WiFi</span>
+                            <span class="tech-tag" data-testid="tag-tech-mqtt">MQTT</span>
+                            <span class="tech-tag" data-testid="tag-tech-sensors">Sensors</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" data-testid="link-github-1">GitHub</a>
+                            <a href="#" class="project-link" data-testid="link-demo-1">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-testid="card-project-2">
+                    <div class="project-image">
+                        <span>🏠</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title" data-testid="text-project-title-2">Smart Home Automation</h3>
+                        <p class="project-description" data-testid="text-project-description-2">Complete home automation system with Arduino controlling lighting, security, and HVAC systems through mobile app interface.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag" data-testid="tag-tech-arduino">Arduino</span>
+                            <span class="tech-tag" data-testid="tag-tech-bluetooth">Bluetooth</span>
+                            <span class="tech-tag" data-testid="tag-tech-relay-control">Relay Control</span>
+                            <span class="tech-tag" data-testid="tag-tech-mobile-app">Mobile App</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" data-testid="link-github-2">GitHub</a>
+                            <a href="#" class="project-link" data-testid="link-demo-2">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-testid="card-project-3">
+                    <div class="project-image">
+                        <span>🤖</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title" data-testid="text-project-title-3">Robotic Arm Controller</h3>
+                        <p class="project-description" data-testid="text-project-description-3">Precision robotic arm control system using STM32 microcontroller with inverse kinematics algorithms and real-time servo control.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag" data-testid="tag-tech-stm32">STM32</span>
+                            <span class="tech-tag" data-testid="tag-tech-servo-control">Servo Control</span>
+                            <span class="tech-tag" data-testid="tag-tech-kinematics">Kinematics</span>
+                            <span class="tech-tag" data-testid="tag-tech-real-time">Real-time</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" data-testid="link-github-3">GitHub</a>
+                            <a href="#" class="project-link" data-testid="link-demo-3">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-testid="card-project-4">
+                    <div class="project-image">
+                        <span>🚗</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title" data-testid="text-project-title-4">CAN Bus Vehicle Monitor</h3>
+                        <p class="project-description" data-testid="text-project-description-4">Vehicle diagnostic system reading CAN bus data, displaying engine parameters, and logging performance metrics for fleet management.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag" data-testid="tag-tech-can-protocol">CAN Protocol</span>
+                            <span class="tech-tag" data-testid="tag-tech-vehicle-systems">Vehicle Systems</span>
+                            <span class="tech-tag" data-testid="tag-tech-data-logging">Data Logging</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" data-testid="link-github-4">GitHub</a>
+                            <a href="#" class="project-link" data-testid="link-demo-4">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-testid="card-project-5">
+                    <div class="project-image">
+                        <span>☀️</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title" data-testid="text-project-title-5">Solar Panel Optimizer</h3>
+                        <p class="project-description" data-testid="text-project-description-5">MPPT solar charge controller with battery management system, optimizing power harvest and protecting battery health.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag" data-testid="tag-tech-power-electronics">Power Electronics</span>
+                            <span class="tech-tag" data-testid="tag-tech-mppt">MPPT</span>
+                            <span class="tech-tag" data-testid="tag-tech-battery-management">Battery Management</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" data-testid="link-github-5">GitHub</a>
+                            <a href="#" class="project-link" data-testid="link-demo-5">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-testid="card-project-6">
+                    <div class="project-image">
+                        <span>📡</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title" data-testid="text-project-title-6">Wireless Sensor Network</h3>
+                        <p class="project-description" data-testid="text-project-description-6">Multi-node wireless sensor network for agricultural monitoring with mesh topology and low-power consumption design.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag" data-testid="tag-tech-lora">LoRa</span>
+                            <span class="tech-tag" data-testid="tag-tech-mesh-network">Mesh Network</span>
+                            <span class="tech-tag" data-testid="tag-tech-low-power">Low Power</span>
+                            <span class="tech-tag" data-testid="tag-tech-agriculture">Agriculture</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" data-testid="link-github-6">GitHub</a>
+                            <a href="#" class="project-link" data-testid="link-demo-6">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title" data-testid="text-skills-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category" data-testid="category-microcontrollers">
+                    <h3>Microcontrollers</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Arduino</span>
+                        <span class="skill-tag">ESP32/ESP8266</span>
+                        <span class="skill-tag">STM32</span>
+                        <span class="skill-tag">PIC</span>
+                        <span class="skill-tag">Raspberry Pi</span>
+                    </div>
+                </div>
+                <div class="skill-category" data-testid="category-programming">
+                    <h3>Programming</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">C/C++</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Assembly</span>
+                        <span class="skill-tag">VHDL/Verilog</span>
+                        <span class="skill-tag">MATLAB</span>
+                    </div>
+                </div>
+                <div class="skill-category" data-testid="category-protocols">
+                    <h3>Communication Protocols</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">I2C</span>
+                        <span class="skill-tag">SPI</span>
+                        <span class="skill-tag">UART</span>
+                        <span class="skill-tag">CAN</span>
+                        <span class="skill-tag">WiFi</span>
+                        <span class="skill-tag">Bluetooth</span>
+                    </div>
+                </div>
+                <div class="skill-category" data-testid="category-tools">
+                    <h3>Development Tools</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">KiCad</span>
+                        <span class="skill-tag">Altium Designer</span>
+                        <span class="skill-tag">PlatformIO</span>
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Oscilloscope</span>
+                        <span class="skill-tag">Logic Analyzer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title" data-testid="text-contact-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's work together</h3>
+                    <p>Interested in collaborating on embedded systems projects? Let's discuss your ideas and requirements.</p>
+                    <div class="contact-methods">
+                        <a href="mailto:contact@example.com" class="contact-method" data-testid="link-email">
+                            <span class="contact-icon">📧</span>
+                            <span>contact@example.com</span>
+                        </a>
+                        <a href="tel:+1234567890" class="contact-method" data-testid="link-phone">
+                            <span class="contact-icon">📱</span>
+                            <span>+1 (234) 567-890</span>
+                        </a>
+                        <a href="https://linkedin.com/in/example" class="contact-method" data-testid="link-linkedin" target="_blank" rel="noopener">
+                            <span class="contact-icon">💼</span>
+                            <span>LinkedIn Profile</span>
+                        </a>
+                        <a href="https://github.com/example" class="contact-method" data-testid="link-github" target="_blank" rel="noopener">
+                            <span class="contact-icon">💻</span>
+                            <span>GitHub Profile</span>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" action="mailto:contact@example.com" method="get" enctype="text/plain" data-testid="form-contact">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required data-testid="input-name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required data-testid="input-email">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required data-testid="input-subject">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="body" rows="5" required data-testid="input-message"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" data-testid="button-submit-form">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p data-testid="text-footer">&copy; 2025 Embedded Systems Engineer. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+</body>
+</html>

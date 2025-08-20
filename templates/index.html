@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Embedded Systems Engineer Portfolio - Showcasing innovative hardware and software projects">
+    <meta name="keywords" content="embedded systems, engineering, portfolio, hardware, software, microcontrollers">
+    <title>John Smith - Embedded Systems Engineer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="preload" href="{{ url_for('static', filename='style.css') }}" as="style">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav-container" role="navigation">
+        <div class="nav-content">
+            <div class="nav-logo">
+                <a href="#home" class="logo-link">JS</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Embedded Systems Engineer</h1>
+                <p class="hero-subtitle">Designing intelligent hardware solutions for tomorrow's technology</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="{{ url_for('static', filename='images/profile.svg') }}" alt="Profile illustration" class="profile-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-description">
+                        Passionate embedded systems engineer with 5+ years of experience in developing 
+                        innovative hardware and software solutions. Specialized in microcontroller programming, 
+                        IoT devices, and real-time systems design.
+                    </p>
+                    <div class="experience-grid">
+                        <div class="experience-item">
+                            <h3>Hardware Design</h3>
+                            <p>PCB design, schematic capture, and component selection for optimal performance</p>
+                        </div>
+                        <div class="experience-item">
+                            <h3>Firmware Development</h3>
+                            <p>C/C++ programming for microcontrollers, RTOS implementation, and driver development</p>
+                        </div>
+                        <div class="experience-item">
+                            <h3>System Integration</h3>
+                            <p>Complete system design from concept to production, including testing and validation</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                
+                <!-- Project 1 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="{{ url_for('static', filename='images/project1.svg') }}" alt="IoT Environmental Monitor">
+                        <div class="project-overlay">
+                            <span class="project-category">IoT Device</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">IoT Environmental Monitor</h3>
+                        <p class="project-description">
+                            Advanced environmental monitoring system using ESP32 with multiple sensors 
+                            for temperature, humidity, air quality, and noise levels.
+                        </p>
+                        
+                        <!-- Expandable details -->
+                        <input type="checkbox" id="project1-toggle" class="project-toggle">
+                        <label for="project1-toggle" class="project-expand">View Details</label>
+                        
+                        <div class="project-details">
+                            <div class="tech-specs">
+                                <h4>Technical Specifications</h4>
+                                <ul class="specs-list">
+                                    <li><strong>Microcontroller:</strong> ESP32-WROOM-32</li>
+                                    <li><strong>Sensors:</strong> DHT22, MQ-135, MAX9814</li>
+                                    <li><strong>Communication:</strong> WiFi, MQTT protocol</li>
+                                    <li><strong>Power:</strong> Solar panel with Li-Ion battery backup</li>
+                                    <li><strong>Range:</strong> 100m WiFi connectivity</li>
+                                </ul>
+                            </div>
+                            <div class="project-features">
+                                <h4>Key Features</h4>
+                                <ul class="features-list">
+                                    <li>Real-time data transmission to cloud dashboard</li>
+                                    <li>Low power consumption with deep sleep mode</li>
+                                    <li>Weather-resistant IP65 enclosure</li>
+                                    <li>Over-the-air firmware updates</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="{{ url_for('static', filename='images/project2.svg') }}" alt="Smart Motor Controller">
+                        <div class="project-overlay">
+                            <span class="project-category">Motor Control</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Smart Motor Controller</h3>
+                        <p class="project-description">
+                            High-performance brushless DC motor controller with integrated PID control 
+                            and CAN bus communication for industrial automation.
+                        </p>
+                        
+                        <input type="checkbox" id="project2-toggle" class="project-toggle">
+                        <label for="project2-toggle" class="project-expand">View Details</label>
+                        
+                        <div class="project-details">
+                            <div class="tech-specs">
+                                <h4>Technical Specifications</h4>
+                                <ul class="specs-list">
+                                    <li><strong>Microcontroller:</strong> STM32F407VGT6</li>
+                                    <li><strong>Motor Type:</strong> BLDC up to 500W</li>
+                                    <li><strong>Communication:</strong> CAN 2.0B, RS485</li>
+                                    <li><strong>Control:</strong> Advanced PID with feed-forward</li>
+                                    <li><strong>Safety:</strong> Hardware and software protection</li>
+                                </ul>
+                            </div>
+                            <div class="project-features">
+                                <h4>Key Features</h4>
+                                <ul class="features-list">
+                                    <li>Sensorless control with Hall sensor backup</li>
+                                    <li>Field-oriented control (FOC) algorithm</li>
+                                    <li>Real-time diagnostics and fault reporting</li>
+                                    <li>Configurable acceleration/deceleration profiles</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="{{ url_for('static', filename='images/project3.svg') }}" alt="Wearable Health Tracker">
+                        <div class="project-overlay">
+                            <span class="project-category">Wearable Tech</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Wearable Health Tracker</h3>
+                        <p class="project-description">
+                            Ultra-low power wearable device for continuous health monitoring 
+                            with heart rate, SpO2, and activity tracking capabilities.
+                        </p>
+                        
+                        <input type="checkbox" id="project3-toggle" class="project-toggle">
+                        <label for="project3-toggle" class="project-expand">View Details</label>
+                        
+                        <div class="project-details">
+                            <div class="tech-specs">
+                                <h4>Technical Specifications</h4>
+                                <ul class="specs-list">
+                                    <li><strong>Microcontroller:</strong> nRF52832 SoC</li>
+                                    <li><strong>Sensors:</strong> MAX30102, MPU6050, BME280</li>
+                                    <li><strong>Display:</strong> 0.96" OLED 128x64</li>
+                                    <li><strong>Battery:</strong> 150mAh Li-Po, 7-day life</li>
+                                    <li><strong>Connectivity:</strong> Bluetooth 5.0 LE</li>
+                                </ul>
+                            </div>
+                            <div class="project-features">
+                                <h4>Key Features</h4>
+                                <ul class="features-list">
+                                    <li>Continuous heart rate and SpO2 monitoring</li>
+                                    <li>Step counting and sleep pattern analysis</li>
+                                    <li>Smartphone app with data visualization</li>
+                                    <li>Water-resistant design for daily wear</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="category-title">Programming Languages</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">C/C++</span>
+                                <span class="skill-level">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Python</span>
+                                <span class="skill-level">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Assembly</span>
+                                <span class="skill-level">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="category-title">Hardware Platforms</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">ARM Cortex-M</span>
+                                <span class="skill-level">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">ESP32/ESP8266</span>
+                                <span class="skill-level">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Arduino/AVR</span>
+                                <span class="skill-level">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 88%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="category-title">Design Tools</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Altium Designer</span>
+                                <span class="skill-level">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">KiCad</span>
+                                <span class="skill-level">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">MATLAB/Simulink</span>
+                                <span class="skill-level">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <a href="mailto:john.smith@example.com" class="contact-link">john.smith@example.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <h3>LinkedIn</h3>
+                            <a href="https://linkedin.com/in/johnsmith" class="contact-link" target="_blank" rel="noopener noreferrer">linkedin.com/in/johnsmith</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <h3>GitHub</h3>
+                            <a href="https://github.com/johnsmith" class="contact-link" target="_blank" rel="noopener noreferrer">github.com/johnsmith</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-cta">
+                    <h3>Ready to collaborate?</h3>
+                    <p>I'm always interested in discussing new projects and opportunities in embedded systems development.</p>
+                    <a href="mailto:john.smith@example.com" class="btn btn-primary">Send Message</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 John Smith. All rights reserved.</p>
+                <p>Embedded Systems Engineer | Hardware & Software Solutions</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

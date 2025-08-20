@@ -1,0 +1,58 @@
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Circle -->
+  <circle cx="200" cy="200" r="180" fill="#f8f9fa" stroke="#e9ecef" stroke-width="2"/>
+  
+  <!-- Profile Illustration -->
+  <g transform="translate(200, 200)">
+    <!-- Head -->
+    <circle cx="0" cy="-50" r="45" fill="#fdbcb4"/>
+    
+    <!-- Hair -->
+    <path d="M -40 -85 Q -45 -95 -35 -100 Q -10 -105 10 -100 Q 40 -95 35 -85 Q 40 -75 30 -70 Q 20 -65 10 -70 Q -10 -70 -20 -65 Q -30 -70 -40 -75 Z" fill="#4a4a4a"/>
+    
+    <!-- Eyes -->
+    <circle cx="-15" cy="-55" r="3" fill="#2c3e50"/>
+    <circle cx="15" cy="-55" r="3" fill="#2c3e50"/>
+    
+    <!-- Nose -->
+    <ellipse cx="0" cy="-45" rx="2" ry="3" fill="#f4a688"/>
+    
+    <!-- Mouth -->
+    <path d="M -8 -35 Q 0 -30 8 -35" stroke="#2c3e50" stroke-width="2" fill="none"/>
+    
+    <!-- Body -->
+    <rect x="-30" y="-10" width="60" height="80" rx="10" fill="#3498db"/>
+    
+    <!-- Arms -->
+    <ellipse cx="-45" cy="10" rx="12" ry="35" fill="#fdbcb4"/>
+    <ellipse cx="45" cy="10" rx="12" ry="35" fill="#fdbcb4"/>
+    
+    <!-- Hands -->
+    <circle cx="-45" cy="40" r="8" fill="#fdbcb4"/>
+    <circle cx="45" cy="40" r="8" fill="#fdbcb4"/>
+    
+    <!-- Circuit Board Pattern -->
+    <g opacity="0.3">
+      <line x1="-20" y1="0" x2="20" y2="0" stroke="#2c3e50" stroke-width="1"/>
+      <line x1="-20" y1="10" x2="20" y2="10" stroke="#2c3e50" stroke-width="1"/>
+      <line x1="-20" y1="20" x2="20" y2="20" stroke="#2c3e50" stroke-width="1"/>
+      <circle cx="-10" cy="0" r="2" fill="#e74c3c"/>
+      <circle cx="10" cy="10" r="2" fill="#27ae60"/>
+      <circle cx="0" cy="20" r="2" fill="#f39c12"/>
+    </g>
+  </g>
+  
+  <!-- Decorative Tech Elements -->
+  <g opacity="0.2">
+    <rect x="50" y="50" width="20" height="4" fill="#2c3e50" rx="2"/>
+    <rect x="50" y="60" width="15" height="4" fill="#2c3e50" rx="2"/>
+    <rect x="50" y="70" width="25" height="4" fill="#2c3e50" rx="2"/>
+    
+    <rect x="330" y="300" width="20" height="4" fill="#2c3e50" rx="2"/>
+    <rect x="325" y="310" width="15" height="4" fill="#2c3e50" rx="2"/>
+    <rect x="335" y="320" width="25" height="4" fill="#2c3e50" rx="2"/>
+    
+    <circle cx="100" cy="320" r="3" fill="#3498db"/>
+    <circle cx="320" cy="80" r="3" fill="#e74c3c"/>
+  </g>
+</svg>

@@ -1,0 +1,97 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="300" fill="linear-gradient(135deg, #ff7b7b 0%, #667eea 100%)"/>
+  
+  <!-- Motor Housing -->
+  <ellipse cx="200" cy="150" rx="80" ry="30" fill="#2c3e50"/>
+  <ellipse cx="200" cy="145" rx="80" ry="30" fill="#34495e"/>
+  
+  <!-- Motor Shaft -->
+  <rect x="195" y="100" width="10" height="90" fill="#7f8c8d"/>
+  <circle cx="200" cy="100" r="8" fill="#95a5a6"/>
+  
+  <!-- Rotor -->
+  <circle cx="200" cy="145" r="40" fill="#e74c3c" opacity="0.8"/>
+  <circle cx="200" cy="145" r="35" fill="#c0392b" opacity="0.6"/>
+  <circle cx="200" cy="145" r="30" fill="#a93226" opacity="0.8"/>
+  
+  <!-- Rotor blades/windings -->
+  <g transform="translate(200, 145)">
+    <g transform="rotate(0)">
+      <rect x="-25" y="-3" width="50" height="6" fill="#2c3e50" rx="3"/>
+      <rect x="-3" y="-25" width="6" height="50" fill="#2c3e50" rx="3"/>
+    </g>
+    <g transform="rotate(45)">
+      <rect x="-20" y="-2" width="40" height="4" fill="#34495e" rx="2"/>
+      <rect x="-2" y="-20" width="4" height="40" fill="#34495e" rx="2"/>
+    </g>
+  </g>
+  
+  <!-- Controller Board -->
+  <rect x="50" y="50" width="100" height="80" rx="5" fill="#27ae60"/>
+  <rect x="55" y="55" width="90" height="70" rx="3" fill="#2ecc71"/>
+  
+  <!-- MCU Chip -->
+  <rect x="85" y="75" width="30" height="30" rx="3" fill="#2c3e50"/>
+  <text x="100" y="93" text-anchor="middle" font-size="8" fill="white">STM32</text>
+  
+  <!-- Components on board -->
+  <rect x="60" y="60" width="15" height="8" fill="#34495e" rx="2"/>
+  <rect x="120" y="60" width="20" height="6" fill="#e74c3c" rx="1"/>
+  <rect x="60" y="115" width="12" height="10" fill="#f39c12" rx="2"/>
+  <rect x="120" y="115" width="18" height="8" fill="#9b59b6" rx="2"/>
+  
+  <!-- Connection traces -->
+  <g stroke="#2c3e50" stroke-width="2" fill="none" opacity="0.3">
+    <path d="M 85 90 L 75 90 L 75 65"/>
+    <path d="M 115 90 L 130 90 L 130 65"/>
+    <path d="M 100 105 L 100 120"/>
+  </g>
+  
+  <!-- Power connections -->
+  <rect x="20" y="80" width="20" height="40" fill="#e74c3c" rx="3"/>
+  <text x="30" y="103" text-anchor="middle" font-size="10" fill="white" transform="rotate(-90, 30, 103)">PWR</text>
+  
+  <!-- CAN Bus connection -->
+  <rect x="250" y="50" width="100" height="30" rx="5" fill="#3498db"/>
+  <text x="300" y="70" text-anchor="middle" font-size="12" fill="white">CAN BUS</text>
+  
+  <!-- Connection cables -->
+  <g stroke="#34495e" stroke-width="4" fill="none">
+    <path d="M 150 90 Q 175 85 195 120"/>
+    <path d="M 250 65 Q 225 70 205 120"/>
+  </g>
+  
+  <!-- Rotation indicator -->
+  <g transform="translate(200, 145)">
+    <path d="M 0 -50 A 50 50 0 0 1 35.36 -35.36" stroke="#f39c12" stroke-width="3" fill="none" marker-end="url(#arrowhead)"/>
+    <text x="25" y="-45" font-size="12" fill="#f39c12">ω</text>
+  </g>
+  
+  <!-- Arrow marker definition -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#f39c12"/>
+    </marker>
+  </defs>
+  
+  <!-- Performance indicators -->
+  <g transform="translate(320, 180)">
+    <rect x="-25" y="-15" width="50" height="30" rx="5" fill="rgba(255,255,255,0.9)"/>
+    <text x="0" y="-5" text-anchor="middle" font-size="10" fill="#2c3e50">500W</text>
+    <text x="0" y="8" text-anchor="middle" font-size="8" fill="#7f8c8d">Max Power</text>
+  </g>
+  
+  <!-- Safety features -->
+  <g opacity="0.7">
+    <circle cx="80" cy="200" r="15" fill="#e74c3c"/>
+    <text x="80" y="205" text-anchor="middle" font-size="10" fill="white">STOP</text>
+    
+    <rect x="120" y="190" width="30" height="20" rx="3" fill="#f39c12"/>
+    <text x="135" y="203" text-anchor="middle" font-size="8" fill="white">TEMP</text>
+  </g>
+  
+  <!-- Labels -->
+  <text x="200" y="250" text-anchor="middle" font-size="16" font-weight="bold" fill="white">Smart Motor Controller</text>
+  <text x="200" y="270" text-anchor="middle" font-size="12" fill="#ecf0f1">BLDC with PID Control &amp; CAN Bus</text>
+</svg>
