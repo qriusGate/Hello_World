@@ -109,6 +109,10 @@ h3 { font-size: 1.5rem; }
 
 .nav-toggle {
     display: none;
+}
+
+.nav-toggle-label {
+    display: none;
     background: none;
     border: none;
     font-size: 1.5rem;
@@ -508,23 +512,23 @@ section {
         padding: 2rem 0;
     }
 
-    .nav-menu.active {
+    .nav-toggle:checked ~ .nav-menu {
         left: 0;
     }
 
-    .nav-toggle {
+    .nav-toggle-label {
         display: block;
     }
 
-    .nav-toggle.active .hamburger {
+    .nav-toggle:checked + .nav-toggle-label .hamburger {
         transform: rotate(45deg);
     }
 
-    .nav-toggle.active .hamburger::before {
+    .nav-toggle:checked + .nav-toggle-label .hamburger::before {
         transform: rotate(90deg) translate(-8px, 0px);
     }
 
-    .nav-toggle.active .hamburger::after {
+    .nav-toggle:checked + .nav-toggle-label .hamburger::after {
         transform: rotate(90deg) translate(8px, 0px);
     }
 
